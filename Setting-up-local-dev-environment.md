@@ -11,7 +11,7 @@ See ["Getting Started - Installing Git"](https://git-scm.com/book/en/v2/Getting-
 
 ## 3. Add ssh key (optional)
 
-See ["Connecting to GitHub with SSH"](https://help.github.com/articles/connecting-to-github-with-ssh/) to set up authenticating to github via SSH instead of username/password. Not needed for Git for Windows.
+See ["Connecting to GitHub with SSH"](https://help.github.com/articles/connecting-to-github-with-ssh/) to set up authenticating to github via SSH instead of username/password.
 
 ## 4. Set up the database
 Depending on whether you are using XAMPP or MySQL server directly:
