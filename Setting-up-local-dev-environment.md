@@ -55,7 +55,8 @@ git clone https://github.com/SmartCampusUWindsor/smart-campus.git
 ln -s $PWD /var/www/html
 ```
 
-### **or** Clone the repo directly into the default DocumentRoot - This currently breaks the site due to relative links (site doesn't expect the extra `smart-campus` level)
+### **or** Clone the repo directly into the default DocumentRoot
+This currently breaks the site due to relative links (site doesn't expect the extra `smart-campus` level)
 ```
 cd /var/www/html && git clone https://github.com/SmartCampusUWindsor/smart-campus.git
 ```
