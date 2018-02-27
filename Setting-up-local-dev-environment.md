@@ -3,7 +3,7 @@ Feel free to update this guide if it's incorrect, missing anything, or just plai
 ## 1. Setup local web server and database server
 A couple options:
 * Download [XAMPP](https://www.apachefriends.org/index.html), and choose the Apache and MySQL packages on installation. (__recommended__)
-* Install [Apache](https://httpd.apache.org/download.cgi) and [MySQL](https://dev.mysql.com/downloads/mysql/) servers.
+* or install [Apache](https://httpd.apache.org/download.cgi) and [MySQL](https://dev.mysql.com/downloads/mysql/) servers.
 
 ## 2. Install git
 
@@ -18,8 +18,11 @@ Depending on whether you are using XAMPP or MySQL server directly:
 ### XAMPP: 
 1. Start Apache and MySQL servers. 
 2. Go to "Admin" for MySQL to open the control panel.
+
 [[images/xampp_mysql.png]]
+
 3. Go to "SQL" and paste the contents of [db_schema.sql](https://github.com/SmartCampusUWindsor/smart-campus/blob/secure_db_creds/sample/db_schema.sql). Press "Go" to create the database.
+
 [[images/sql_createdb.png]]
 
 ### MySQL: 
@@ -36,8 +39,10 @@ Apache will use `DocumentRoot` and `Directory` fields in httpd.conf file to serv
 ```
 git clone https://github.com/SmartCampusUWindsor/smart-campus.git
 ```
-Open httpd.conf (XAMP: "Config" for Apache.) 
+Open httpd.conf (XAMP: "Config" for Apache.)
+ 
 [[images/xampp_apacheconfig.png]]
+
 Change DocumentRoot and Directory to the path for the cloned repo.
 ```
 DocumentRoot "/path/to/smart-campus"
