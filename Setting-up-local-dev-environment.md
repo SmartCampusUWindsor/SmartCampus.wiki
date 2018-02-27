@@ -52,7 +52,7 @@ DocumentRoot "/path/to/smart-campus"
 ### **or** Create a symlink (linux/macos) from workspace to Apache root:
 ```
 git clone https://github.com/SmartCampusUWindsor/smart-campus.git
-ln -s $PWD /var/www/html
+ln -s ./smart-campus /var/www/html
 ```
 
 ### **or** Clone the repo directly into the default DocumentRoot
