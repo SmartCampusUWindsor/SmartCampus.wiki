@@ -35,7 +35,7 @@ mysql -u $username -p < db_schema.sql
 
 Apache will use `DocumentRoot` and `Directory` fields in httpd.conf file to serve the project. Usually these point locations like `/var/www/html` or `/xampp/htdocs`. Heres a few ways to set up your environment to work with Apache - all assume `/var/www/html` as Apache root:
 
-### 1. Point Apache to the location of the repo (__recommended__):
+### Point Apache to the location of the repo (__recommended__):
 ```
 git clone https://github.com/SmartCampusUWindsor/smart-campus.git
 ```
@@ -49,13 +49,13 @@ DocumentRoot "/path/to/smart-campus"
 <Directory "/path/to/smart-campus">
 ```
 
-### 2. **or** Create a symlink (linux/macos) from workspace to Apache root:
+### **or** Create a symlink (linux/macos) from workspace to Apache root:
 ```
 git clone https://github.com/SmartCampusUWindsor/smart-campus.git
 ln -s $PWD /var/www/html
 ```
 
-### 3. **or** Clone the repo directly into the default DocumentRoot - This currently breaks the site due to relative links (site doesn't expect the extra `smart-campus` level)
+### **or** Clone the repo directly into the default DocumentRoot - This currently breaks the site due to relative links (site doesn't expect the extra `smart-campus` level)
 ```
 cd /var/www/html && git clone https://github.com/SmartCampusUWindsor/smart-campus.git
 ```
