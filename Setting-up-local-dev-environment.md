@@ -17,8 +17,10 @@ See ["Connecting to GitHub with SSH"](https://help.github.com/articles/connectin
 Depending on whether you are using XAMPP or MySQL server directly:
 ### XAMPP: 
 1. Start Apache and MySQL servers. 
-2. Go to "Admin" for MySQL to open the control panel. 
+2. Go to "Admin" for MySQL to open the control panel.
+[[images/xampp_mysql.png]]
 3. Go to "SQL" and paste the contents of [db_schema.sql](https://github.com/SmartCampusUWindsor/smart-campus/blob/secure_db_creds/sample/db_schema.sql). Press "Go" to create the database.
+[[images/sql_createdb.png]]
 
 ### MySQL: 
 Download [db_schema.sql](https://github.com/SmartCampusUWindsor/smart-campus/blob/secure_db_creds/sample/db_schema.sql). Run the script from within mysql or using the following command:
@@ -30,29 +32,33 @@ mysql -u $username -p < db_schema.sql
 
 Apache will use `DocumentRoot` and `Directory` fields in httpd.conf file to serve the project. Usually these point locations like `/var/www/html` or `/xampp/htdocs`. Heres a few ways to set up your environment to work with Apache - all assume `/var/www/html` as Apache root:
 
-1. Point Apache to the location of the repo (__recommended__):
+### 1. Point Apache to the location of the repo (__recommended__):
 ```
 git clone https://github.com/SmartCampusUWindsor/smart-campus.git
 ```
-   Open httpd.conf (XAMP: "Config" for Apache.) and change DocumentRoot and Directory to the path for the cloned repo.
+Open httpd.conf (XAMP: "Config" for Apache.) 
+[[images/xampp_apacheconfig.png]]
+Change DocumentRoot and Directory to the path for the cloned repo.
 ```
 DocumentRoot "/path/to/smart-campus"
 <Directory "/path/to/smart-campus">
 ```
 
-2. **or** Create a symlink (linux/macos) from workspace to Apache root:
+### 2. **or** Create a symlink (linux/macos) from workspace to Apache root:
 ```
 git clone https://github.com/SmartCampusUWindsor/smart-campus.git
 ln -s $PWD /var/www/html
 ```
 
-3. **or** Clone the repo directly into the default DocumentRoot - This currently breaks the site due to relative links (site doesn't expect the extra `smart-campus` level)
+### 3. **or** Clone the repo directly into the default DocumentRoot - This currently breaks the site due to relative links (site doesn't expect the extra `smart-campus` level)
 ```
 cd /var/www/html && git clone https://github.com/SmartCampusUWindsor/smart-campus.git
 ```
 
 ## 6. Create private_html
 Where ever you ended up cloning the repo, create another folder called `private_html`.
+
+[[images/making_private_html.png]]
 
 Create a file called `db_config.ini` inside of private_html, with the following contents:
 
