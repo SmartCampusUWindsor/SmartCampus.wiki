@@ -43,7 +43,7 @@ Open httpd.conf (XAMP: "Config" for Apache.)
  
 [[images/xampp_apacheconfig.png]]
 
-Change DocumentRoot and Directory to the path for the cloned repo.
+Find and change DocumentRoot and Directory to the path for the cloned repo.
 ```
 DocumentRoot "/path/to/smart-campus"
 <Directory "/path/to/smart-campus">
